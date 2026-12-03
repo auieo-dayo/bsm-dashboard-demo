@@ -2,6 +2,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 
+# このサンプルはBSMv9.0以降で使えなくなります。
+
 ## [BSM](https://github.com/auieo-dayo/bedrock-server-manager)のwww/に配置で動くダッシュボードのデモ達
 
 ### 同封されているダッシュボード
